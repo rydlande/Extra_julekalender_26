@@ -11,6 +11,7 @@ import luke15 from '../assets/luke15.png'
 import luke18 from '../assets/luke18.mp4'
 import luke19 from '../assets/luke19.png'
 import luke20 from '../assets/luke20.gif'
+import luke21 from '../assets/luke21.mp4'
 import luke22 from '../assets/luke22.mp4'
 import luke23 from '../assets/2025/luke23.gif'
 import luke24 from '../assets/luke24.mp4'
@@ -262,19 +263,12 @@ export const dailyContent = {
             },
         ],
     },
-    21:/*{ 
+    21:{ 
         type: 'video', 
-        src: luke1,
-        description: 'Introduksjon til Extras julekalender',
+        src: luke21,
+        description: 'Julesang',
         aspectRatio: 'aspect-video',
         height: 'h-[50vw] md:h-[380px] lg:h-[480px]'
-    },*/
-    {
-        type: 'text',
-        format: 'paragraphs',
-        paragraphs: [
-            { text: 'Placeholder', style: 'text-2xl md:text-3xl lg:text-5xl mt-11 md:mt-14 lg:mt-24' },
-        ],
     },
     22: {
         type: 'video', 
