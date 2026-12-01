@@ -262,19 +262,12 @@ export const dailyContent = {
             },
         ],
     },
-    21:/*{ 
+    21:{ 
         type: 'video', 
-        src: luke1,
-        description: 'Introduksjon til Extras julekalender',
+        src: luke21,
+        description: 'Julesang',
         aspectRatio: 'aspect-video',
         height: 'h-[50vw] md:h-[380px] lg:h-[480px]'
-    },*/
-    {
-        type: 'text',
-        format: 'paragraphs',
-        paragraphs: [
-            { text: 'Placeholder', style: 'text-2xl md:text-3xl lg:text-5xl mt-11 md:mt-14 lg:mt-24' },
-        ],
     },
     22: {
         type: 'video', 
