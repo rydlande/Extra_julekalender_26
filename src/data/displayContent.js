@@ -7,6 +7,7 @@ import luke6 from '../assets/luke6.gif'
 import luke10 from '../assets/luke10.mp4'
 import luke11 from '../assets/luke11.mp4'
 import luke13 from '../assets/luke13.gif'
+import luke14 from '../assets/luke14.mp4'
 import luke15 from '../assets/luke15.png'
 import luke17 from '../assets/luke17.mp4'
 import luke18 from '../assets/luke18.mp4'
@@ -168,19 +169,12 @@ export const dailyContent = {
             },
         ],
     },
-    14: /*{ 
+    14: { 
         type: 'video', 
         src: luke14,
-        description: '',
-        aspectRatio: 'aspect-video',
-        height: 'h-[50vw] md:h-[380px] lg:h-[480px]'
-    },*/
-    {
-        type: 'text',
-        format: 'paragraphs',
-        paragraphs: [
-            { text: 'Placeholder', style: 'text-2xl md:text-3xl lg:text-5xl mt-11 md:mt-14 lg:mt-24' },
-        ],
+        description: 'Ledelsen går lucia på kontoret',
+        aspectRatio: 'aspect-[9/16]',
+        height: 'h-[560px] md:h-[720px]'
     },
     15: {
         type: 'text',
@@ -259,7 +253,7 @@ export const dailyContent = {
     21:{ 
         type: 'video', 
         src: luke21,
-        description: 'De synger "På låven sitter nissen"',
+        description: 'Ledelsen synger "På låven sitter nissen"',
         aspectRatio: 'aspect-video',
         height: 'h-[50vw] md:h-[380px] lg:h-[480px]'
     },
