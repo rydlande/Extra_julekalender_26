@@ -8,8 +8,8 @@ import luke10 from '../assets/luke10.mp4'
 import luke11 from '../assets/luke11.mp4'
 import luke13 from '../assets/luke13.gif'
 import luke15 from '../assets/luke15.png'
+import luke17 from '../assets/luke17.mp4'
 import luke18 from '../assets/luke18.mp4'
-import luke19 from '../assets/luke19.png'
 import luke20 from '../assets/luke20.gif'
 import luke21 from '../assets/luke21.mp4'
 import luke22 from '../assets/luke22.mp4'
@@ -42,7 +42,7 @@ export const dailyContent = {
     3: {
         type: 'image',
         src: luke3,
-        description: '',
+        description: 'Jule Bingo',
         aspectRatio: 'aspect-[873/1153]',
         height: 'h-[450px] md:h-[700px]',
     },
@@ -170,8 +170,8 @@ export const dailyContent = {
     },
     14: /*{ 
         type: 'video', 
-        src: luke1,
-        description: 'Introduksjon til Extras julekalender',
+        src: luke14,
+        description: '',
         aspectRatio: 'aspect-video',
         height: 'h-[50vw] md:h-[380px] lg:h-[480px]'
     },*/
@@ -214,19 +214,12 @@ export const dailyContent = {
             { text: 'Kommenter hvilke filmer du tror det er på Viva!', style: 'font-ExtraRound-Regular text-base md:text-xl lg:text-2xl mt-8 md:mt-8 lg:mt-8 mb-4 md:mb-6 lg:mb-8' },
         ],
     },
-    17: /*{ 
+    17: { 
         type: 'video', 
-        src: luke1,
-        description: 'Introduksjon til Extras julekalender',
-        aspectRatio: 'aspect-video',
-        height: 'h-[50vw] md:h-[380px] lg:h-[480px]'
-    },*/
-    {
-        type: 'text',
-        format: 'paragraphs',
-        paragraphs: [
-            { text: 'Placeholder', style: 'text-2xl md:text-3xl lg:text-5xl mt-11 md:mt-14 lg:mt-24' },
-        ],
+        src: luke17,
+        description: 'Ronny Brede Aase mimer julegåter',
+        aspectRatio: 'aspect-[4/5]',
+        height: 'h-[400px] md:h-[750px]'
     },
     18: { 
         type: 'video', 
@@ -266,7 +259,7 @@ export const dailyContent = {
     21:{ 
         type: 'video', 
         src: luke21,
-        description: 'Julesang',
+        description: 'De synger "På låven sitter nissen"',
         aspectRatio: 'aspect-video',
         height: 'h-[50vw] md:h-[380px] lg:h-[480px]'
     },
