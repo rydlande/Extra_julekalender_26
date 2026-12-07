@@ -4,6 +4,7 @@ import luke3 from '../assets/luke3.png'
 import luke4 from '../assets/luke4.mp4'
 import luke5 from '../assets/luke5.png'
 import luke6 from '../assets/luke6.gif'
+import luke8 from '../assets/luke8.mp4'
 import luke10 from '../assets/luke10.mp4'
 import luke11 from '../assets/luke11.mp4'
 import luke13 from '../assets/luke13.gif'
@@ -16,8 +17,6 @@ import luke21 from '../assets/luke21.mp4'
 import luke22 from '../assets/luke22.mp4'
 import luke23 from '../assets/2025/luke23.gif'
 import luke24 from '../assets/luke24.mp4'
-
-
 
 export const dailyContent = {
     1: { 
@@ -103,45 +102,33 @@ export const dailyContent = {
             { text: 'Kommenter hvilke sanger du tror det er i kommentarfeltet på Viva!', style: 'font-ExtraRound-Regular text-base md:text-xl lg:text-2xl mt-8 md:mt-8 lg:mt-8 mb-4 md:mb-6 lg:mb-8' },
         ],
     },
-    8: {
-        type: 'text',
-        format: 'paragraphs',
-        paragraphs: [
-            { text: '1. Hva kalles skinnet på ribba som skal bli sprøtt?', style: 'font-ExtraRound-Regular text-xl md:text-2xl lg:text-4xl mt-11 md:mt-14 lg:mt-24' },
-            { text: '2. Hvilken by får et stort juletre i gave fra Oslo hvert år?', style: 'font-ExtraRound-Regular text-xl md:text-2xl lg:text-4xl mt-2 md:mt-2 lg:mt-4' },
-            { text: '3. Hvor mange slag småkaker skal man ha til jul ifølge tradisjonen?', style: 'font-ExtraRound-Regular text-xl md:text-2xl lg:text-4xl mt-2 md:mt-2 lg:mt-4' },
-            { text: '4. Hva heter skomakeren i julekalenderen «Jul i Skomakergata»?', style: 'font-ExtraRound-Regular text-xl md:text-2xl lg:text-4xl mt-2 md:mt-2 lg:mt-4' },
-            { text: '5. Hvem skrev «Musevisa»?', style: 'font-ExtraRound-Regular text-xl md:text-2xl lg:text-4xl mt-2 md:mt-2 lg:mt-4 mb-4 md:mb-6 lg:mb-8' },
-        ],
+    8: { 
+        type: 'video', 
+        src: luke8,
+        description: 'Love Actually',
+        aspectRatio: 'aspect-video',
+                height: 'h-[50vw] md:h-[380px] lg:h-[480px]'
     },
-    9: {
-        type: 'text',
-        format: 'paragraphs',
-        paragraphs: [
-            { text: 'Julestria er i full gang, og vi vil vite hvordan dere holder energien oppe!', style: 'font-ExtraRound-Regular text-xl md:text-2xl lg:text-4xl mt-11 md:mt-14 lg:mt-24' },
-            { text: 'Fullfør setningen i kommentarfeltet på Viva: «Det som redder vakta i desember er …»', style: 'text-2xl md:text-3xl lg:text-5xl mt-4 md:mt-6 lg:mt-8' },
-            { text: 'Er det kaffen, julemusikken eller kollegaen som alltid har en dårlig vits på lur?', style: 'font-ExtraRound-Regular text-xl md:text-2xl lg:text-4xl mt-4 md:mt-6 lg:mt-8 mb-2 md:mb-4 lg:mb-6' },
-        ]
+    9: { 
+        type: 'video', 
+        src: luke21,
+        description: 'Ledelsen synger "På låven sitter nissen"',
+        aspectRatio: 'aspect-video',
+        height: 'h-[50vw] md:h-[380px] lg:h-[480px]'
     },
-    10: {
-        type: 'text',
-        format: 'paragraphs',
-        paragraphs: [
-            { text: 'Gjett lyden!', style: 'text-xl md:text-2xl lg:text-4xl mt-11 md:mt-14 lg:mt-24 mb-4 md:mb-6 lg:mb-8' },
-            {
-                type: 'video', 
-                src: luke10,
-                description: 'Lyden til luke 10',
-                style: 'w-full h-auto rounded-md',
-            },
-        ],
-    },
-    11: { 
+    10: { 
         type: 'video', 
         src: luke11,
         description: 'Extrapott episode 3',
         aspectRatio: 'aspect-video',
                 height: 'h-[50vw] md:h-[380px] lg:h-[480px]'
+    },
+    11: { 
+        type: 'video', 
+        src: luke14,
+        description: 'Ledelsen går lucia på kontoret',
+        aspectRatio: 'aspect-[9/16]',
+        height: 'h-[560px] md:h-[720px]'
     },
     12: {
         type: 'text',
@@ -169,12 +156,18 @@ export const dailyContent = {
             },
         ],
     },
-    14: { 
-        type: 'video', 
-        src: luke14,
-        description: 'Ledelsen går lucia på kontoret',
-        aspectRatio: 'aspect-[9/16]',
-        height: 'h-[560px] md:h-[720px]'
+    14: {
+        type: 'text',
+        format: 'paragraphs',
+        paragraphs: [
+            { text: 'Gjett lyden!', style: 'text-xl md:text-2xl lg:text-4xl mt-11 md:mt-14 lg:mt-24 mb-4 md:mb-6 lg:mb-8' },
+            {
+                type: 'video', 
+                src: luke10,
+                description: 'Lyden til luke 10',
+                style: 'w-full h-auto rounded-md',
+            },
+        ],
     },
     15: {
         type: 'text',
@@ -223,15 +216,11 @@ export const dailyContent = {
                 height: 'h-[50vw] md:h-[380px] lg:h-[480px]'
     },
     19: {
-        type: 'text',
-        format: 'paragraphs',
-        paragraphs: [
-            { text: "Et julekort til dere fantastiske Extra-ansatte.", style: 'font-ExtraRound-bold text-base md:text-xl lg:text-2xl mt-8 md:mt-11 lg:mt-11' },
-            { text: 'Desember er en hektisk måned i dagligvarebransjen. Mens alle andre gjør seg klare til jul, er det noen som sørger for at julen faktisk kommer på plass.', style: 'font-ExtraRound-Regular text-base md:text-xl lg:text-2xl mt- md:mt-4 lg:mt-8' },
-            { text: 'Det er dere som låser opp døra mens det fortsatt er mørkt ute, og dere som slukker lyset når resten av byen har gått hjem. Dere fyller hyllene med ribbe, pinnekjøtt og julebrus, holder humøret oppe når køen blir lang og vet alltid hvilken hylle som skjuler en ekstra marsipangris.', style: 'font-ExtraRound-Regular text-base md:text-xl lg:text-2xl mt-4 md:mt-4 lg:mt-8' },
-            { text: 'Det kan ikke sies nok, for innsatsen deres betyr alt. Handleturen er en stor del av juleforberedelsene, og dere er grunnen til at den går knirkefritt, selv på lille julaften.', style: 'font-ExtraRound-Regular text-base md:text-xl lg:text-2xl mt-4 md:mt-4 lg:mt-8' },
-            { text: 'Så til alle dere fantastiske Extra-ansatte, som møter tidlig, jobber sent og hjelper kundene gjennom desember: Tusen takk.', style: 'font-ExtraRound-Regular text-base md:text-xl lg:text-2xl mt-4 md:mt-4 lg:mt-8' },
-        ],
+        type: 'video', 
+        src: luke22, 
+        description: 'Tilbakeblikk fra jubileumsåret',
+        aspectRatio: 'aspect-square',
+        height: 'h-[320px] md:h-[500px]'
     },
     20: {
         type: 'text',
@@ -250,19 +239,21 @@ export const dailyContent = {
             },
         ],
     },
-    21:{ 
-        type: 'video', 
-        src: luke21,
-        description: 'Ledelsen synger "På låven sitter nissen"',
-        aspectRatio: 'aspect-video',
-        height: 'h-[50vw] md:h-[380px] lg:h-[480px]'
+    21: {
+        type: 'text',
+        format: 'paragraphs',
+        paragraphs: [
+            { text: 'Julestria er i full gang, og vi vil vite hvordan dere holder energien oppe!', style: 'font-ExtraRound-Regular text-xl md:text-2xl lg:text-4xl mt-11 md:mt-14 lg:mt-24' },
+            { text: 'Fullfør setningen i kommentarfeltet på Viva: «Det som redder vakta i desember er …»', style: 'text-2xl md:text-3xl lg:text-5xl mt-4 md:mt-6 lg:mt-8' },
+            { text: 'Er det kaffen, julemusikken eller kollegaen som alltid har en dårlig vits på lur?', style: 'font-ExtraRound-Regular text-xl md:text-2xl lg:text-4xl mt-4 md:mt-6 lg:mt-8 mb-2 md:mb-4 lg:mb-6' },
+        ]
     },
-    22: {
+    22: { 
         type: 'video', 
-        src: luke22, 
-        description: 'Tilbakeblikk fra jubileumsåret',
-        aspectRatio: 'aspect-square',
-        height: 'h-[320px] md:h-[500px]'
+        src: luke24,
+        description: 'Extrapott episode 5',
+        aspectRatio: 'aspect-video',
+                height: 'h-[50vw] md:h-[380px] lg:h-[480px]'
     },
     23: {
         type: 'text',
@@ -287,11 +278,15 @@ export const dailyContent = {
             },
         ],
     },
-    24: { 
-        type: 'video', 
-        src: luke24,
-        description: 'Extrapott episode 5',
-        aspectRatio: 'aspect-video',
-                height: 'h-[50vw] md:h-[380px] lg:h-[480px]'
+    24: {
+        type: 'text',
+        format: 'paragraphs',
+        paragraphs: [
+            { text: "Et julekort til dere fantastiske Extra-ansatte.", style: 'font-ExtraRound-bold text-base md:text-xl lg:text-2xl mt-8 md:mt-11 lg:mt-11' },
+            { text: 'Desember er en hektisk måned i dagligvarebransjen. Mens alle andre gjør seg klare til jul, er det noen som sørger for at julen faktisk kommer på plass.', style: 'font-ExtraRound-Regular text-base md:text-xl lg:text-2xl mt- md:mt-4 lg:mt-8' },
+            { text: 'Det er dere som låser opp døra mens det fortsatt er mørkt ute, og dere som slukker lyset når resten av byen har gått hjem. Dere fyller hyllene med ribbe, pinnekjøtt og julebrus, holder humøret oppe når køen blir lang og vet alltid hvilken hylle som skjuler en ekstra marsipangris.', style: 'font-ExtraRound-Regular text-base md:text-xl lg:text-2xl mt-4 md:mt-4 lg:mt-8' },
+            { text: 'Det kan ikke sies nok, for innsatsen deres betyr alt. Handleturen er en stor del av juleforberedelsene, og dere er grunnen til at den går knirkefritt, selv på lille julaften.', style: 'font-ExtraRound-Regular text-base md:text-xl lg:text-2xl mt-4 md:mt-4 lg:mt-8' },
+            { text: 'Så til alle dere fantastiske Extra-ansatte, som møter tidlig, jobber sent og hjelper kundene gjennom desember: Tusen takk.', style: 'font-ExtraRound-Regular text-base md:text-xl lg:text-2xl mt-4 md:mt-4 lg:mt-8' },
+        ],
     },
 };
