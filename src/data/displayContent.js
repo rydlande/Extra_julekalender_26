@@ -170,16 +170,11 @@ export const dailyContent = {
         ],
     },
     15: {
-        type: 'text',
-        format: 'paragraphs',
-        paragraphs: [
-            { text: 'Hjelp nissen frem til julekakene!', style: 'text-xl md:text-2xl lg:text-4xl mt-11 md:mt-14 lg:mt-24' },
-            {
-                image: luke15,
-                alt: '', 
-                style: 'mt-4 md:mt-6 lg:mt-8 mb-2 md:mb-4 lg:mb-6 w-full h-auto',
-            },
-        ],
+        type: 'video', 
+        src: luke22, 
+        description: 'Tilbakeblikk fra jubileumsåret',
+        aspectRatio: 'aspect-square',
+        height: 'h-[320px] md:h-[500px]'
     },
     16: 
     {
@@ -216,11 +211,16 @@ export const dailyContent = {
                 height: 'h-[50vw] md:h-[380px] lg:h-[480px]'
     },
     19: {
-        type: 'video', 
-        src: luke22, 
-        description: 'Tilbakeblikk fra jubileumsåret',
-        aspectRatio: 'aspect-square',
-        height: 'h-[320px] md:h-[500px]'
+        type: 'text',
+        format: 'paragraphs',
+        paragraphs: [
+            { text: 'Hjelp nissen frem til julekakene!', style: 'text-xl md:text-2xl lg:text-4xl mt-11 md:mt-14 lg:mt-24' },
+            {
+                image: luke15,
+                alt: '', 
+                style: 'mt-4 md:mt-6 lg:mt-8 mb-2 md:mb-4 lg:mb-6 w-full h-auto',
+            },
+        ],
     },
     20: {
         type: 'text',
